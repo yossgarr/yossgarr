@@ -8,38 +8,15 @@
   </a>
 </div>
 
----
+## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> Tech Stack & Tools
 
-### 👨‍💻 Tentang Saya
-- 🔭 **Fokus Saat Ini:** Mengembangkan sistem monitoring berbasis IoT dan mobile app.
-- 🌱 **Sedang Mendalami:** Protokol jaringan industri & arsitektur cloud/container.
-- 💬 **Tanya Saya Tentang:** ESP32, Arduino, Flutter, atau integrasi sensor MQTT.
-- ⚡ **Fun Fact:** Lebih suka ngoprek hardware sampai larut malam daripada nonton film.
+<div align='center'>
+  <img src="https://skillicons.dev/icons?i=react,go,nextjs,laravel,docker,ubuntu,debian,nginx,arduino,rassberrypi" />
+</div>
+<br>
 
----
 
-### 🛠️ Tech Stack & Tools
-
-**Languages & Frameworks:**  
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-**Hardware & IoT:**  
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipsemosquitto&logoColor=white)
-
-**DevOps & Tools:**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 Statistik GitHub
+### Statistik
 
 <div align="center">
   <!-- GitHub Streak Stats -->
@@ -48,13 +25,13 @@
 
 ---
 
-### 📬 Hubungi Saya
+### Contact
+
 
 <div align="center">
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:emailanda@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+	
+  [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/735856909541965875) 
+  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yosstakke_)
+  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yosi-anggara-60b042348/)
+  
 </div>
